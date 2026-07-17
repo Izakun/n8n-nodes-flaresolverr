@@ -15,7 +15,7 @@ export class FlareSolverr implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'FlareSolverr',
 		name: 'flareSolverr',
-		icon: { light: 'file:flareSolverr.svg', dark: 'file:flareSolverr.svg' },
+		icon: { light: 'file:flareSolverr.svg', dark: 'file:flareSolverr.dark.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
